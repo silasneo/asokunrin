@@ -1,5 +1,9 @@
 {
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": ".",
   "rewrites": [
-    { "source": "/((?!assets/|styles/|scripts/|public/|favicon.ico).*)", "destination": "/index.html" }
+    { "source": "/((?!assets/|scripts/|public/|favicon.ico).*)", "destination": "/index.html" }
   ]
 }
