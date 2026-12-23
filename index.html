@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>asokunrin — Where African Menswear Meets the World</title>
+<meta name="description" content="asokunrin is a premium global marketplace showcasing exceptional African menswear designers — agbada, kaftans, senator wear, bespoke tailoring and contemporary African formalwear.">
+<meta property="og:title" content="asokunrin — African Menswear, Redefined.">
+<meta property="og:description" content="Discover exceptional menswear from Africa's finest designers. From timeless traditional craftsmanship to contemporary global style.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+<div class="announce" id="announce"><span id="announceText">The Ceremonial Collection has arrived — new agbada pieces from our featured designers</span></div>
+
+<header class="site-header" id="siteHeader">
+  <button class="icon-btn nav-toggle" data-action="menu" aria-label="Open menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h12"/></svg>
+  </button>
+  <nav class="nav-left" aria-label="Primary">
+    <a href="/styles/agbada" data-nav>New Arrivals</a>
+    <a href="/" data-nav data-scroll="styles">Shop by Style</a>
+    <a href="/designers" data-nav>Designers</a>
+  </nav>
+  <a class="wordmark" href="/" data-nav aria-label="asokunrin home">asokunrin<span class="dot">.</span></a>
+  <nav class="nav-right" aria-label="Secondary">
+    <a href="/styles/bespoke" data-nav>Bespoke</a>
+    <a href="/" data-nav data-scroll="editorial">Editorial</a>
+    <a class="nav-cta" href="/sell-on-asokunrin" data-nav>Become a Designer</a>
+  </nav>
+  <div class="nav-icons">
+    <button class="icon-btn" data-action="search" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="icon-btn hide-sm" data-action="account" aria-label="Account">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+    </button>
+    <a class="icon-btn" href="/wishlist" data-nav aria-label="Wishlist">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.4 5c3.4 0 5.3 3.6 3.7 6.7C19.5 16.3 12 21 12 21Z" transform="scale(0.92) translate(1 1)"/></svg>
+      <span class="badge-count" id="wishCount" hidden>0</span>
+    </a>
+    <button class="icon-btn" data-action="bag" aria-label="Shopping bag">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="icon-btn menu-close" data-action="menu-close" aria-label="Close menu">✕</button>
+  <nav>
+    <a href="/styles/agbada" data-nav>New Arrivals</a>
+    <a href="/" data-nav data-scroll="styles">Shop by Style</a>
+    <a href="/designers" data-nav>Designers</a>
+    <a href="/styles/bespoke" data-nav>Bespoke</a>
+    <a href="/" data-nav data-scroll="editorial">Editorial</a>
+    <a href="/sell-on-asokunrin" data-nav>Become a Designer</a>
+    <a href="/wishlist" data-nav>Wishlist</a>
+  </nav>
+  <p class="menu-foot">asokunrin — Where African Menswear Meets the World.</p>
+</div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="footer-news">
+    <div>
+      <p class="eyebrow">The asokunrin Letter</p>
+      <h3>New designers, collections &amp; stories — first.</h3>
+    </div>
+    <form class="news-form" id="newsForm">
+      <input type="email" required placeholder="Your email address" aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="wordmark light" href="/" data-nav>asokunrin<span class="dot">.</span></a>
+      <p>A global marketplace celebrating African craftsmanship, individuality, heritage and contemporary male style.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram" data-action="social">Instagram</a>
+        <a href="#" aria-label="Pinterest" data-action="social">Pinterest</a>
+        <a href="#" aria-label="X" data-action="social">X</a>
+        <a href="#" aria-label="YouTube" data-action="social">YouTube</a>
+      </div>
+      <label class="currency-label">Country / Currency
+        <select id="currencySelect" aria-label="Country and currency">
+          <option value="NGN">Nigeria — NGN ₦</option>
+          <option value="USD">United States — USD $</option>
+          <option value="GBP">United Kingdom — GBP £</option>
+          <option value="EUR">Europe — EUR €</option>
+        </select>
+      </label>
+    </div>
+    <nav aria-label="Marketplace">
+      <h4>Marketplace</h4>
+      <a href="/designers" data-nav>Browse Designers</a>
+      <a href="/" data-nav data-scroll="styles">Browse Categories</a>
+      <a href="/styles/ready-to-wear" data-nav>Ready-to-Wear</a>
+      <a href="/styles/bespoke" data-nav>Bespoke Fashion</a>
+      <a href="/styles/agbada" data-nav>New Arrivals</a>
+    </nav>
+    <nav aria-label="Designers">
+      <h4>For Designers</h4>
+      <a href="/sell-on-asokunrin" data-nav>Sell on asokunrin</a>
+      <a href="/become-a-designer" data-nav>Become a Designer</a>
+      <a href="/sell-on-asokunrin" data-nav data-scroll="plans">Subscription Plans</a>
+      <a href="/designers" data-nav>Featured Designers</a>
+    </nav>
+    <nav aria-label="Company">
+      <h4>Company</h4>
+      <a href="/" data-nav data-scroll="editorial">Editorial</a>
+      <a href="#" data-action="footer-info" data-info="About asokunrin|asokunrin is a global marketplace showcasing exceptional African menswear designers, fashion houses and tailors — from timeless agbada craftsmanship to contemporary global style.">About asokunrin</a>
+      <a href="#" data-action="footer-info" data-info="Help &amp; Support|Browse a piece, open its page, and use Enquire with Designer to speak directly with the designer about sizing, fabric and delivery. Checkout arrives in a future release.">Help &amp; Support</a>
+      <a href="#" data-action="footer-info" data-info="Contact|Write to us at hello@asokunrin.com — for buyers, designers and press.">Contact</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 asokunrin. Demonstration prototype — designer profiles and listings shown are illustrative.</span>
+    <span><a href="#" data-action="footer-info" data-info="Terms|This prototype demonstrates the asokunrin marketplace experience. Enquiries are illustrative and no payments are processed.">Terms</a> · <a href="#" data-action="footer-info" data-info="Privacy|Prototype only: wishlist and form entries stay in your browser and are not transmitted.">Privacy</a></span>
+  </div>
+</footer>
+
+<!-- Search overlay -->
+<div class="overlay search-overlay" id="searchOverlay" aria-hidden="true">
+  <button class="icon-btn overlay-close" data-action="search-close" aria-label="Close search">✕</button>
+  <div class="search-box">
+    <p class="eyebrow">Search asokunrin</p>
+    <form id="searchForm">
+      <input id="searchInput" type="search" placeholder="Agbada, kaftan, a designer…" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div class="search-tags">
+      <span>Popular:</span>
+      <button data-action="search-tag" data-q="agbada">Agbada</button>
+      <button data-action="search-tag" data-q="kaftan">Kaftan</button>
+      <button data-action="search-tag" data-q="senator">Senator Wear</button>
+      <button data-action="search-tag" data-q="Mai Atafo">Mai Atafo</button>
+      <button data-action="search-tag" data-q="wedding">Wedding</button>
+    </div>
+  </div>
+</div>
+
+<!-- Enquiry drawer -->
+<div class="drawer-scrim" id="drawerScrim" data-action="close-drawers"></div>
+<aside class="drawer" id="enquiryDrawer" aria-hidden="true" aria-label="Enquire with designer"></aside>
+<aside class="drawer" id="bagDrawer" aria-hidden="true" aria-label="Shopping bag"></aside>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="icon-btn lb-close" data-action="lightbox-close" aria-label="Close viewer">✕</button>
+  <button class="icon-btn lb-nav prev" data-action="lightbox-prev" aria-label="Previous image">‹</button>
+  <img id="lightboxImg" alt="Product image enlarged">
+  <span class="watermark light">asokunrin.com</span>
+  <button class="icon-btn lb-nav next" data-action="lightbox-next" aria-label="Next image">›</button>
+  <p class="lb-counter" id="lightboxCounter"></p>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<div class="modal-wrap" id="modalWrap" aria-hidden="true"><div class="modal-card" id="modalCard"></div></div>
+
+<script src="/scripts/data.js"></script>
+<script src="/scripts/app.js"></script>
+</body>
+</html>
